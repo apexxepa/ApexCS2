@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Rt as e,Vn as t,zt as n}from"#entry";import{t as r}from"./ZK_P3ndf.js";var i=t({available_cents:0,hold_cents:0,pending_withdraw_cents:0}),a=null;function o(){async function t(){let t=e().profile.value;if(!t)return;let{data:r}=await n().from(`balances`).select(`*`).eq(`user_id`,t.id).maybeSingle();r&&(i.value=r)}function o(){t(),a??=r(()=>void t(),3e4)}return{balance:i,refresh:t,start:o}}export{o as t};

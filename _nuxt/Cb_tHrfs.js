@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Et as e,Jn as t,Pn as n,Qn as r,an as i,bn as a,cn as o,nn as s}from"#entry";import{t as c}from"./CYdyhYJf.js";var l=Object.assign(o({__name:`LangSwitch`,setup(o){let{locale:l,setLocale:u}=e();return(e,o)=>(a(),s(c,{variant:`ghost`,color:`neutral`,size:`xs`,class:`font-mono text-[10px] font-semibold px-1.5`,onClick:o[0]||=e=>t(u)(t(l)===`en`?`vi`:`en`)},{default:n(()=>[i(r(t(l)===`en`?`VI`:`EN`),1)]),_:1}))}}),{__name:`LangSwitch`});export{l as t};

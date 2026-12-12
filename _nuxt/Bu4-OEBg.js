@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Ft as e,Pn as t,Pt as n,an as r,bn as i,cn as a}from"#entry";var o=Object.assign(a({__name:`BrandMark`,props:{to:{}},setup(a){return(o,s)=>(i(),e(n,{to:a.to??`/`,class:`text-sm font-bold text-white tracking-tight`},{default:t(()=>[...s[0]||=[r(`ApexCS2`,-1)]]),_:1},8,[`to`]))}}),{__name:`BrandMark`});export{o as t};
